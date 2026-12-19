@@ -1,0 +1,12 @@
+﻿[
+  { "name": "LocalSend", "category": "Sistem & Araçlar", "url": "https://localsend.org/" },
+  { "name": "WizTree", "category": "Sistem & Araçlar", "url": "https://www.diskanalyzer.com/" },
+  { "name": "7-Zip", "category": "Sistem & Araçlar", "url": "https://www.7-zip.org/" },
+  { "name": "Bitwarden", "category": "Güvenlik", "url": "https://bitwarden.com/" },
+  { "name": "LibreOffice", "category": "Ofis", "url": "https://www.libreoffice.org/" },
+  { "name": "Google Chrome", "category": "Tarayıcı", "url": "https://www.google.com/chrome/" },
+  { "name": "Python", "category": "Geliştirme", "url": "https://www.python.org/downloads/" },
+  { "name": "Visual Studio Code", "category": "Geliştirme", "url": "https://code.visualstudio.com/" },
+  { "name": "Git", "category": "Geliştirme", "url": "https://git-scm.com/downloads" },
+  { "name": "GitHub Desktop", "category": "Geliştirme", "url": "https://desktop.github.com/" }
+]

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>scriptalen — Projeler ve Hakkında</title>
+    <style>
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --border: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .site-header {
+        border-bottom: 1px solid var(--border);
+        background: rgba(11, 17, 32, 0.9);
+      }
+
+      .site-header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 60px;
+      }
+
+      .brand {
+        color: var(--text);
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 1.1rem;
+      }
+
+      .nav {
+        display: flex;
+        gap: 18px;
+      }
+
+      .nav a {
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .nav a:hover {
+        color: var(--text);
+      }
+
+      main {
+        padding: 40px 20px 64px;
+        display: grid;
+        gap: 36px;
+      }
+
+      .about-section h1,
+      .projects-section h2 {
+        margin-top: 0;
+      }
+
+      .about-section p {
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .project-card {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 18px;
+        border-radius: 14px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+      }
+
+      .project-icon {
+        flex-shrink: 0;
+        border-radius: 12px;
+      }
+
+      .project-body h3 {
+        margin: 0 0 4px;
+      }
+
+      .project-body p {
+        margin: 0 0 12px;
+        color: var(--muted);
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 8px 14px;
+        border-radius: 8px;
+        background: var(--accent);
+        color: #06121e;
+        font-weight: 600;
+        text-decoration: none;
+        transition: opacity 0.2s;
+      }
+
+      .btn:hover {
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#">scriptalen</a>
+        <nav class="nav">
+          <a href="#about">Hakkında</a>
+          <a href="#projects">Projeler</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="about" class="about-section">
+        <h1>Hakkında</h1>
+        <p>
+          Masaüstü ve sistem iş akışlarını sadeleştiren araçlar geliştiriyorum.
+          Hafif arayüzler, otomasyon betikleri ve açık kaynaklı yardımcı
+          uygulamalar üretiyorum.
+        </p>
+      </section>
+
+      <section id="projects" class="projects-section">
+        <h2>Projeler</h2>
+
+        <article class="project-card">
+          <svg
+            class="project-icon"
+            xmlns="http://w3.org"
+            viewBox="0 0 120 120"
+            width="60"
+            height="60"
+            role="img"
+            aria-label="PlanDeck ikonu"
+          >
+            <rect
+              x="4"
+              y="4"
+              width="112"
+              height="112"
+              rx="24"
+              fill="#1e293b"
+              stroke="#38bdf8"
+              stroke-width="6"
+            />
+            <rect x="26" y="32" width="68" height="12" rx="6" fill="#38bdf8" />
+            <rect x="26" y="54" width="50" height="12" rx="6" fill="#818cf8" />
+            <rect x="26" y="76" width="58" height="12" rx="6" fill="#34d399" />
+          </svg>
+
+          <div class="project-body">
+            <h3>PlanDeck</h3>
+            <p>Python ve Tkinter tabanlı masaüstü planlama uygulaması.</p>
+            <a
+              class="btn"
+              href="https://github.com"
+              target="_blank"
+              rel="noopener"
+            >
+              v0.1.0 İndir (Windows)
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
